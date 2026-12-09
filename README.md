@@ -65,3 +65,4 @@ Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
 ## Author
 
 Taniya Kaur
+[![Architecture diagram of taniyakaur/scraper_pipeline](https://gitdiagram.com/taniyakaur/scraper_pipeline/diagram.png)](https://gitdiagram.com/taniyakaur/scraper_pipeline?utm_source=readme&utm_medium=picture)
